@@ -1,0 +1,18 @@
+{
+  "personalDetails": {
+    "firstName": "Mohd",
+    "lastName": "Taufik",
+    "fullName": "Mohd Taufik",
+    "email": "taufik@gmail.com",
+    "phoneNumber": "9999999999"
+  },
+
+  "addressDetails": {
+    "addressLine1": "C-894/5 Sai Nagar",
+    "addressLine2": "Komal Tower D",
+    "city": "Faridabad",
+    "state": "Haryana",
+    "pincode": "121003",
+    "country": "India"
+  }
+}
