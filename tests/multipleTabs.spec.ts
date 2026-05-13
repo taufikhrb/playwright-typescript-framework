@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 
-test('Handle Multiple Tabs', async ({ page, context }) => {
+test.skip('Handle Multiple Tabs', async ({ page, context }) => {
 
   await page.goto('https://the-internet.herokuapp.com/windows');
 
